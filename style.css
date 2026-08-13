@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "IBM Plex Sans JP", sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+
+.cabecalho {
+    background-color: #0b2210;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+}
+
+
+.logo-img {
+    height: 70px; 
+    width: auto;
+}
+
+
+.banner {
+    position: relative;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('FtCYxtUaUAMQ2e-.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+}
+
+.banner-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.subtitulo {
+    color: #ff9900;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.banner h1 {
+    font-size: 32px;
+    color: #ffffff;
+}
+
+.banner h1 span {
+    color: #ff9900;
+}
+
+.data-oferta {
+    color: #ff9900;
+    font-weight: bold;
+}
+
+.botao-amarelo {
+    background-color: #ff9900;
+    color: #000000;
+    padding: 12px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+.container-seta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: -25px 0;
+    position: relative;
+    z-index: 10;
+}
+
+.circulo-seta {
+    width: 50px;
+    height: 50px;
+    background-color: #0b2210;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.beneficios {
+    background-color: #e8f5e9;
+    padding: 70px 20px 50px 20px;
+    text-align: center;
+}
+
+.beneficios h2 {
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.grid-beneficios {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.beneficio-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 180px;
+}
+
+.circulo-icone {
+    width: 120px;
+    height: 120px;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.circulo-icone img {
+    width: 60px;
+    height: auto;
+}
+
+.beneficio-card p {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+.produtos {
+    padding: 70px 20px 50px 20px;
+    text-align: center;
+}
+
+.produtos h2 {
+    font-size: 22px;
+    margin-bottom: 40px;
+}
+
+.grid-produtos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.produto-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+}
+
+.produto-img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.preco-antigo {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.preco-antigo s {
+    color: #ff9900;
+}
+
+.preco-novo {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.botao-carrinho {
+    background-color: #ff9900;
+    color: #000000;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 15px;
+    font-size: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.rodape {
+    background-color: #0b2210;
+    color: white;
+    padding: 40px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.coluna-rodape {
+    width: 45%;
+    font-size: 12px;
+}
+
+.logo-rodape {
+    height: 60px;
+    width: auto;
+    margin-bottom: 15px;
+}
